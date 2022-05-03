@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -133,3 +132,5 @@ tortoise/.models/*
 tortoise/random_voices/*
 .custom/*
 results/*
+config.bat
+node_modules
