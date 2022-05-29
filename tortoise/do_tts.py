@@ -7,6 +7,8 @@ import torchaudio
 from api import TextToSpeech, MODELS_DIR
 from utils.audio import load_voices
 
+import utils.transport
+import utils.session
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--text', type=str, help='Text to speak.', default="The expressiveness of autoregressive transformers is literally nuts! I absolutely adore them.")
