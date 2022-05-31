@@ -1,11 +1,22 @@
 import setuptools
+import os
+import glob
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 
 with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
+data_dir = 'tortoise/data'
+data_files = [(data_dir, list(glob.glob(os.path.join(data_dir, '*'))))]
+
 setuptools.setup(
     name="TorToiSe",
     packages=setuptools.find_packages(),
+    data_files=data_files,
     version="2.4.0",
     author="James Betker",
     author_email="james@adamant.ai",
