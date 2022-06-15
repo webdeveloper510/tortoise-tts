@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -133,3 +132,5 @@ dmypy.json
 .custom/*
 results/*
 debug_states/*
+config.bat
+node_modules
